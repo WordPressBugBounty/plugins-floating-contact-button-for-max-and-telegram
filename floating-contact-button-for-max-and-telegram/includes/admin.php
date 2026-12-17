@@ -89,7 +89,7 @@ function max_button_render_settings() {
 
             $pro_url = $is_ru
                 ? 'https://cryptolamer.ru/airtheme-contact-button-pro/'
-                : 'https://cryptolamer.ru/airtheme-contact-button-pro-eng/';
+                : 'https://buymeacoffee.com/cryptolamer/e/514099';
 
             $cards = apply_filters(
                 'max_button_admin_cards',

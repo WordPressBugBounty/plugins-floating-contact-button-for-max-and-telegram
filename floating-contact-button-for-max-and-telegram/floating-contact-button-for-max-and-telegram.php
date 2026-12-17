@@ -3,7 +3,7 @@
  * Plugin Name: Floating Contact Button for MAX and Telegram
  * Plugin URI:  https://cryptolamer.ru/support-the-plugin-floating-contact-button-for-max-and-telegram-eng/
  * Description: Floating Contact Button (Telegram, WhatsApp, Facebook Messenger, MAX). From Russia with love.
- * Version:     1.2.3
+ * Version:     1.2.4
  * Author:      alexwp12
  * License:     GPLv2 or later
  * Text Domain: floating-contact-button-for-max-and-telegram
@@ -56,7 +56,7 @@ add_filter(
 
         $pro_url = $is_ru
             ? 'https://cryptolamer.ru/airtheme-contact-button-pro/'
-            : 'https://cryptolamer.ru/airtheme-contact-button-pro-eng/';
+            : 'https://buymeacoffee.com/cryptolamer/e/514099';
 
         // Link to PRO addon
         $pro_link = '<a href="' . esc_url( $pro_url ) . '" target="_blank" rel="noopener noreferrer">Contact Button PRO</a>';

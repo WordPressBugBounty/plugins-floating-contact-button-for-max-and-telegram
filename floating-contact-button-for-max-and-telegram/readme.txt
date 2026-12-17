@@ -5,7 +5,7 @@ Tags: telegram, whatsapp, facebook messenger, contact button, floating button
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.2.3
+Stable tag: 1.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,9 @@ Possibly in future updates. The plugin is actively maintained.
 3. Expanded contact menu with multiple messengers
 
 == Changelog ==
+
+= 1.2.4 =
+* Updated the English Contact Button PRO link to the purchase page.
 
 = 1.2.3 =
 * Compatibility update: tested up to WordPress 7.2.
